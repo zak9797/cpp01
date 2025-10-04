@@ -1,0 +1,4 @@
+# Test file for Sed is for losers
+Hello world!
+This is a test. Hello again.
+HelloHello
